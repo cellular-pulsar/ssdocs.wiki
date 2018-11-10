@@ -1,4 +1,4 @@
-**Routing: **`Libraries.Tables~`
+**Routing:** `Libraries.Tables~`
 ***
 ## IterateWithFunc(Table, Func)
 | Args| Description |
